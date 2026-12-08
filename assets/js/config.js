@@ -17,7 +17,7 @@
 window.SITE_CONFIG = {
   /* ---------- Agency details ---------- */
   agencyName: 'TTSET Digital',
-  email: 'info@ttsetglobal.com',             // REPLACE if needed
+  email: 'yougangflore@icloud.com',             // REPLACE if needed
   // Telephone is optional. Leave '' to hide it everywhere.
   // Example format: '+237 6XX XXX XXX' (display) and '+2376XXXXXXXX' (link).
   phoneDisplay: '',
@@ -46,7 +46,7 @@ window.SITE_CONFIG = {
      REPLACE 'GTM-XXXXXXX' with your container ID (Admin > Container ID).
      The GA4 measurement ID (G-XXXXXXXXXX) is NOT entered here — it is
      configured inside GTM (Google tag). See GA4-GTM-GUIDE.md. */
-  gtmId: 'GTM-XXXXXXX',
+  gtmId: 'GTM-57WPSVMS',
 
   /* Consent mode:
      'basic'    = GTM (and therefore GA4) is NOT loaded until the visitor
